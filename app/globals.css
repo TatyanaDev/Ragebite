@@ -1,6 +1,11 @@
 @import "tailwindcss";
 @import "../styles/fonts.css";
+@import "../styles/clip.css";
 
-body {
+main {
   background: linear-gradient(0deg, #101111, #101111), linear-gradient(0deg, #000000, #000000);
+}
+
+footer {
+  background-color: #0d0e0e;
 }
