@@ -2,7 +2,7 @@
 @import "../styles/fonts.css";
 @import "../styles/clip.css";
 
-main {
+.main-container {
   background: linear-gradient(0deg, #101111, #101111), linear-gradient(0deg, #000000, #000000);
 }
 
