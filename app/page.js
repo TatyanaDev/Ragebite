@@ -40,7 +40,7 @@ export default function Home() {
 
               <Image src="/icons/burger.png" alt="Menu" width={27} height={13} className="cursor-pointer ml-[53px]" />
 
-              <Link href="#" className="h-[100px] w-[203px] bg-[#99FF00] text-black flex items-center justify-center clip-skew-button text-sm hover:text-base ml-[37px] leading-[100%] tracking-[14%] hover:bg-[#1CF9F3] transition-all duration-300">
+              <Link href="#" className="h-[100px] w-[203px] bg-[#99FF00] text-black flex items-center justify-center text-sm hover:text-base ml-[37px] leading-[100%] tracking-[14%] hover:bg-[#1CF9F3] transition-all duration-300" style={{ clipPath: "polygon(0 0, 100% 0, 100% 50%, 100% 100%, 10% 100%, 0 80%)" }}>
                 LET’S WORK
                 <Image src="/icons/arrow-up-right.png" alt="Arrow" width={10} height={10} className="ml-2" />
               </Link>
@@ -75,7 +75,7 @@ export default function Home() {
             </div>
           </section>
 
-          <section className="py-[53px]">
+          <div className="py-[53px]">
             <ul className="flex flex-wrap justify-between items-center gap-y-16 gap-x-[90px]">
               {partners.map((partner) => (
                 <li key={partner.name}>
@@ -83,6 +83,33 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+          </div>
+
+          <section className="pt-[62px] pb-[104px] border-b-2 border-[#39404A82]">
+            <h2 className="font-orbitron text-4xl leading-[135%] tracking-[-1%] text-white font-normal mb-[37px]">Sparkadia | Web3-powered Gaming & Community Platform</h2>
+
+            <div className="flex gap-x-[19px]">
+              <Link href="#" className="relative rounded-tl-[10px] rounded-bl-[10px]">
+                <div className="bg-cover bg-center min-w-[870px] min-h-[490px] flex items-end pl-[34px] pb-5" style={{ backgroundImage: 'url("/images/sparkadia-bg.png")' }}>
+                  <p className="text-white font-orbitron font-normal text-[22px] leading-[135%] tracking-[-1%]">Read full case study</p>
+                </div>
+              </Link>
+
+              <article className="max-w-[511px] rounded-br-[10px] bg-custom-gradient pt-[55px] pb-[50px] pl-6 pr-[38px] bg-cover bg-center" style={{ backgroundImage: 'url("/images/co-founder-bg.png")' }}>
+                <Image src="/icons/partners/opti-games-white.png" alt="OptiGames Logo" width={162} height={32} className="mb-[25px]" />
+
+                <p className="font-chakra italic font-semibold text-xl leading-[160%] tracking-[-2%] text-[#E4FAFB] pl-3.5 mb-[30px]">“We were OPTImistic that Ragebite would be an actual partner, not just a vendor after our first meeting with them and we were 100% right. They feel like they are part of our team and are not only great partners, but also great friends. Highly recommend working with their team!”</p>
+
+                <div className="flex items-center justify-between">
+                  <Image src="/icons/co-founders/chandler-thomlison.png" alt="Chandler Thomlison" width={74} height={74} className="rounded-full" />
+
+                  <div>
+                    <p className="font-orbitron font-medium text-xl leading-[146%] tracking-[-7%] text-[#E4FAFB] mb-3">Chandler Thomlison</p>
+                    <p className="font-orbitron font-medium text-base leading-[150%] tracking-[-7%] text-[#9AA8BB]">Co-founder & CEO - Ambitious Games Inc.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
           </section>
         </main>
       </div>
