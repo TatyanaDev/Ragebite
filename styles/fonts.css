@@ -14,36 +14,35 @@
   }
 
   @font-face {
-    font-family: "Normalidad Compact";
-    src: url("/fonts/normalidad/NormalidadCompact-Regular.ttf") format("truetype");
+    font-family: "Orbitron";
+    src: url("/fonts/orbitron/Orbitron-Regular.ttf") format("truetype");
     font-weight: 400;
     font-style: normal;
   }
 
   @font-face {
-    font-family: "Normalidad Compact";
-    src: url("/fonts/normalidad/NormalidadCompact-Medium.ttf") format("truetype");
+    font-family: "Orbitron";
+    src: url("/fonts/orbitron/Orbitron-Medium.ttf") format("truetype");
     font-weight: 500;
     font-style: normal;
   }
 
   @font-face {
-    font-family: "Normalidad Compact";
-    src: url("/fonts/normalidad/NormalidadCompact-Black.ttf") format("truetype");
+    font-family: "Orbitron";
+    src: url("/fonts/orbitron/Orbitron-Black.ttf") format("truetype");
     font-weight: 900;
     font-style: normal;
   }
-
   html {
-    --font-normalidad: "Normalidad Compact", sans-serif;
     --font-chakra: "Chakra Petch", sans-serif;
+    --font-orbitron: "Orbitron", sans-serif;
   }
 
   .font-chakra {
     font-family: var(--font-chakra);
   }
 
-  .font-normalidad {
-    font-family: var(--font-normalidad);
+  .font-orbitron {
+    font-family: var(--font-orbitron);
   }
 }
