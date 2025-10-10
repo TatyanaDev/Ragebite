@@ -42,7 +42,7 @@ export default function Home() {
 
               <Link href="#" className="h-[100px] w-[203px] bg-[#99FF00] text-black flex items-center justify-center text-sm hover:text-base ml-[37px] leading-[100%] tracking-[14%] hover:bg-[#1CF9F3] transition-all duration-300" style={{ clipPath: "polygon(0 0, 100% 0, 100% 50%, 100% 100%, 10% 100%, 0 80%)" }}>
                 LET’S WORK
-                <Image src="/icons/arrow-up-right.png" alt="Arrow" width={10} height={10} className="ml-2" />
+                <Image src="/icons/arrow-up-right-black.png" alt="Arrow" width={10} height={10} className="ml-2" />
               </Link>
             </div>
           </div>
@@ -89,16 +89,15 @@ export default function Home() {
             <h2 className="font-orbitron text-4xl leading-[135%] tracking-[-1%] text-white font-normal mb-[37px]">Sparkadia | Web3-powered Gaming & Community Platform</h2>
 
             <div className="flex gap-x-[19px]">
-              <Link href="#" className="relative rounded-tl-[10px] rounded-bl-[10px]">
-                <div className="bg-cover bg-center min-w-[870px] min-h-[490px] flex items-end pl-[34px] pb-5" style={{ backgroundImage: 'url("/images/sparkadia-bg.png")' }}>
-                  <p className="text-white font-orbitron font-normal text-[22px] leading-[135%] tracking-[-1%]">Read full case study</p>
-                </div>
+              <Link href="#" className="relative">
+                <Image src="/images/sparkadia-bg.png" alt="Sparkadia Case" width={870} height={490} className="w-auto h-auto object-cover rounded-tl-[10px] rounded-bl-[10px]" priority />
+                <p className="absolute bottom-5 left-[34px] text-white font-orbitron font-normal text-[22px] leading-[135%] tracking-[-1%]">Read full case study</p>
               </Link>
 
-              <article className="max-w-[511px] rounded-br-[10px] bg-custom-gradient pt-[55px] pb-[50px] pl-6 pr-[38px] bg-cover bg-center" style={{ backgroundImage: 'url("/images/co-founder-bg.png")' }}>
+              <article className="max-w-[511px] rounded-br-[10px] pt-[55px] pb-[50px] pl-[18px] pr-[32px] bg-cover bg-center" style={{ backgroundImage: 'url("/images/co-founder-bg.png")' }}>
                 <Image src="/icons/partners/opti-games-white.png" alt="OptiGames Logo" width={162} height={32} className="mb-[25px]" />
 
-                <p className="font-chakra italic font-semibold text-xl leading-[160%] tracking-[-2%] text-[#E4FAFB] pl-3.5 mb-[30px]">“We were OPTImistic that Ragebite would be an actual partner, not just a vendor after our first meeting with them and we were 100% right. They feel like they are part of our team and are not only great partners, but also great friends. Highly recommend working with their team!”</p>
+                <p className="font-chakra italic font-semibold text-xl leading-[160%] tracking-[-2%] text-[#E4FAFB] pl-3.5 mb-[62px]">“We were OPTImistic that Ragebite would be an actual partner, not just a vendor after our first meeting with them and we were 100% right. They feel like they are part of our team and are not only great partners, but also great friends. Highly recommend working with their team!”</p>
 
                 <div className="flex items-center justify-between">
                   <Image src="/icons/co-founders/chandler-thomlison.png" alt="Chandler Thomlison" width={74} height={74} className="rounded-full" />
@@ -109,6 +108,41 @@ export default function Home() {
                   </div>
                 </div>
               </article>
+            </div>
+          </section>
+
+          <section className="pt-[46px] pb-[63px]">
+            <h2 className="font-orbitron text-4xl leading-[135%] tracking-[-1%] text-white font-normal mb-[37px]">SaaS Platform Built for Agencies, Brands & Influencers</h2>
+
+            <div className="flex gap-x-[19px] mb-[67px]">
+              <article className="max-w-[511px] rounded-tl-[10px] rounded-bl-[10px] pt-[54px] pb-[50px] px-6 bg-cover bg-center" style={{ backgroundImage: 'url("/images/co-founder-bg.png")' }}>
+                <Image src="/icons/partners/creatorbyte-white.png" alt="Creatorbyte Logo" width={190} height={40} className="mb-[18px]" />
+
+                <p className="font-chakra italic font-semibold text-xl leading-[160%] tracking-[-2%] text-[#E4FAFB] mb-[30px]">Ragebite successfully developed the app and fixed bugs quickly. Their resources were competent and responsive, managing the project well. The team was highly communicative and asked many questions to clarify requirements. Their members produced and delivered exceptionally readable and clean code.</p>
+
+                <div className="flex items-center gap-x-[15px]">
+                  <Image src="/icons/co-founders/lorenzo-andre.png" alt="Lorenzo Andre" width={74} height={74} className="rounded-full" />
+
+                  <div>
+                    <p className="font-orbitron font-medium text-xl leading-[146%] tracking-[-7%] text-[#E4FAFB] mb-3">Lorenzo Andre</p>
+                    <p className="font-orbitron font-medium text-base leading-[150%] tracking-[-7%] text-[#9AA8BB]">Co-founder & CEO - Kaizen Inc</p>
+                  </div>
+                </div>
+              </article>
+
+              <Image src="/images/saas-platform-bg.png" alt="SaaS Platform Case" width={870} height={490} className="rounded-br-[10px]" priority />
+            </div>
+
+            <div className="flex gap-x-[10px] items-start justify-end">
+              <Image src="/icons/3-lines.png" alt="SaaS Platform Case" width={65} height={43} className="mt-[5px]" />
+
+              <div className="flex flex-col">
+                <p className="font-chakra italic font-bold text-lg leading-[151%] text-[#B4C8D2] mb-5 max-w-[470px] uppercase">Dive into more stories to see how we turn ideas into powerful digital products.</p>
+                <Link href="#" className="font-chakra font-bold text-xs text-[#99FF00] flex items-center justify-start leading-[100%] tracking-[14%] transition-all duration-300">
+                  SEE ALL STUDIES
+                  <Image src="/icons/arrow-up-right-green.png" alt="Arrow" width={10} height={10} className="ml-2" />
+                </Link>
+              </div>
             </div>
           </section>
         </main>
