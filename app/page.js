@@ -148,7 +148,9 @@ export default function Home() {
         </main>
       </div>
 
-      <footer className="py-[70px]">footer</footer>
+      <footer className="py-[70px]">
+        <Image src="/images/footer-green-line.png" alt="" width={1728} height={115} className="w-full max-h-[115px]" priority />
+      </footer>
     </>
   );
 }
