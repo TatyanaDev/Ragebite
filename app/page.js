@@ -2,6 +2,21 @@ import Image from "next/image";
 import Link from "next/link";
 
 export default function Home() {
+  const partners = [
+    { name: "Logitech", src: "/icons/partners/logitech.png" },
+    { name: "UGC Events", src: "/icons/partners/ugc-events.png" },
+    { name: "Opti Games", src: "/icons/partners/opti-games.png" },
+    { name: "G2 Game", src: "/icons/partners/g2-game.png" },
+    { name: "EliteGaming Live", src: "/icons/partners/elitegaming.png" },
+    { name: "Betswap", src: "/icons/partners/betswap.png" },
+    { name: "Moonsama", src: "/icons/partners/moonsama.png" },
+    { name: "X5 Games", src: "/icons/partners/x5games.png" },
+    { name: "Tastypill", src: "/icons/partners/tastypill.png" },
+    { name: "Fragster League", src: "/icons/partners/fragster.png" },
+    { name: "Creatorbyte", src: "/icons/partners/creatorbyte.png" },
+    { name: "Kai Zen", src: "/icons/partners/kaizen.png" },
+  ];
+
   return (
     <>
       <div className="main-container">
@@ -58,6 +73,16 @@ export default function Home() {
                 </Link>
               </div>
             </div>
+          </section>
+
+          <section className="py-[53px]">
+            <ul className="flex flex-wrap justify-between items-center gap-y-16 gap-x-[90px]">
+              {partners.map((partner) => (
+                <li key={partner.name}>
+                  <Image src={partner.src} alt={partner.name} width={163} height={41} className="h-auto w-auto object-contain" priority />
+                </li>
+              ))}
+            </ul>
           </section>
         </main>
       </div>
