@@ -40,7 +40,7 @@ export default function Home() {
 
               <Image src="/icons/burger.png" alt="Menu" width={27} height={13} className="cursor-pointer ml-[53px]" />
 
-              <Link href="#" className="h-[100px] w-[203px] bg-[#99FF00] text-black flex items-center justify-center text-sm hover:text-base ml-[37px] leading-[100%] tracking-[14%] hover:bg-[#1CF9F3] transition-all duration-300" style={{ clipPath: "polygon(0 0, 100% 0, 100% 50%, 100% 100%, 10% 100%, 0 80%)" }}>
+              <Link href="#" className="h-[100px] w-[203px] bg-[#99FF00] text-black flex items-center justify-center text-sm hover:text-base ml-[37px] leading-[100%] tracking-[14%] hover:bg-[#1CF9F3] transition-all duration-300 [clip-path:polygon(0%_0%,100%_0%,100%_50%,100%_100%,10%_100%,0%_80%)]">
                 LET’S WORK
                 <Image src="/icons/arrow-up-right-black.png" alt="Arrow" width={10} height={10} className="ml-2" />
               </Link>
@@ -53,21 +53,21 @@ export default function Home() {
             <div className="">
               <h1 className="font-orbitron text-[52px] font-black uppercase mb-[18px] text-[#E4FAFB] leading-[104%] tracking-[-4%] max-w-[1200px]">Digital product development company fuelled by gaming DNA</h1>
 
-              <div className="bg-[#99FF00] rounded-[20px] min-h-[400px] mb-[47px]" />
+              <div className="bg-[#99FF00] rounded-[20px] min-h-[400px] mb-[47px] [clip-path:polygon(97.64%_0%,100%_8.25%,100%_100%,0%_100%,0%_0%)]" />
 
               <p className="font-chakra text-[22px] italic text-[#7A8390] font-bold leading-[129%] uppercase mb-[47px] max-w-[1050px]">We build next-generation DIGITAL PRODUCTS with bold design and modern technology shaped by deep domain expertise and crafted for the PEOPLE of tomorow</p>
 
               <div className="flex justify-between items-end mb-[54px]">
                 <div className="flex gap-x-[26px] font-chakra font-bold leading-[100%] tracking-[14%] text-[12px] mb-1">
-                  <Link href="#" className="bg-[#99FF00] text-black py-[15px] px-12 min-w-[202px] text-center hover:bg-[#1CF9F3] transition-all duration-300 hover:text-[14px] flex items-center justify-center">
+                  <Link href="#" className="button-mask green bg-[#99FF00] text-black py-[15px] px-2.5 transition-all duration-300 hover:text-[14px] mx-4">
                     WORK WITH US
                   </Link>
-                  <Link href="#" className="border-2 border-[#E4FAFB] text-[#E4FAFB] py-[15px] px-12 min-w-[202px] text-center hover:bg-[#1CF9F3] hover:border-[#1CF9F3] transition-all duration-300 hover:text-[14px] hover:text-black flex items-center justify-center">
+                  <Link href="#" className="button-mask black border-[#E4FAFB] text-[#E4FAFB] py-[15px] px-2.5 transition-all duration-300 hover:text-[14px] mx-4">
                     WHAT WE DO
                   </Link>
                 </div>
 
-                <Link href="#" className="cursor-pointer flex items-center">
+                <Link href="#sparkadia" className="cursor-pointer flex items-center">
                   <div className="font-chakra font-bold text-[#454F5C] leading-[100%] tracking-[14%]">SCROLL DOWN</div>
                   <Image src="/icons/scroll-down.png" alt="Menu" width={15} height={20} className="ml-2" />
                 </Link>
@@ -85,7 +85,7 @@ export default function Home() {
             </ul>
           </div>
 
-          <section className="pt-[62px] pb-[104px] border-b-2 border-[#39404A82]">
+          <section id="sparkadia" className="pt-[62px] pb-[104px] border-b-2 border-[#39404A82]">
             <h2 className="font-orbitron text-4xl leading-[135%] tracking-[-1%] text-white font-normal mb-[37px]">Sparkadia | Web3-powered Gaming & Community Platform</h2>
 
             <div className="flex gap-x-[19px]">
@@ -94,7 +94,7 @@ export default function Home() {
                 <p className="absolute bottom-5 left-[34px] text-white font-orbitron font-normal text-[22px] leading-[135%] tracking-[-1%]">Read full case study</p>
               </Link>
 
-              <article className="max-w-[511px] rounded-br-[10px] pt-[55px] pb-[50px] pl-[18px] pr-[32px] bg-cover bg-center" style={{ backgroundImage: 'url("/images/co-founder-bg.png")' }}>
+              <article className="max-w-[511px] rounded-br-[10px] pt-[55px] pb-[50px] pl-[18px] pr-[32px] bg-cover bg-center [clip-path:polygon(93.54%_0%,100%_6.73%,100%_100%,0%_100%,0%_0%)] bg-[url(/images/co-founder-bg.png)]">
                 <Image src="/icons/partners/opti-games-white.png" alt="OptiGames Logo" width={162} height={32} className="mb-[25px]" />
 
                 <p className="font-chakra italic font-semibold text-xl leading-[160%] tracking-[-2%] text-[#E4FAFB] pl-3.5 mb-[62px]">“We were OPTImistic that Ragebite would be an actual partner, not just a vendor after our first meeting with them and we were 100% right. They feel like they are part of our team and are not only great partners, but also great friends. Highly recommend working with their team!”</p>
@@ -115,7 +115,7 @@ export default function Home() {
             <h2 className="font-orbitron text-4xl leading-[135%] tracking-[-1%] text-white font-normal mb-[37px]">SaaS Platform Built for Agencies, Brands & Influencers</h2>
 
             <div className="flex gap-x-[19px] mb-[67px]">
-              <article className="max-w-[511px] rounded-tl-[10px] rounded-bl-[10px] pt-[54px] pb-[50px] px-6 bg-cover bg-center" style={{ backgroundImage: 'url("/images/co-founder-bg.png")' }}>
+              <article className="max-w-[511px] rounded-tl-[10px] rounded-bl-[10px] pt-[54px] pb-[50px] px-6 bg-cover bg-center bg-[url(/images/co-founder-bg.png)]">
                 <Image src="/icons/partners/creatorbyte-white.png" alt="Creatorbyte Logo" width={190} height={40} className="mb-[18px]" />
 
                 <p className="font-chakra italic font-semibold text-xl leading-[160%] tracking-[-2%] text-[#E4FAFB] mb-[30px]">Ragebite successfully developed the app and fixed bugs quickly. Their resources were competent and responsive, managing the project well. The team was highly communicative and asked many questions to clarify requirements. Their members produced and delivered exceptionally readable and clean code.</p>
@@ -130,7 +130,7 @@ export default function Home() {
                 </div>
               </article>
 
-              <Image src="/images/saas-platform-bg.png" alt="SaaS Platform Case" width={870} height={490} className="rounded-br-[10px]" priority />
+              <Image src="/images/saas-platform-bg.png" alt="SaaS Platform Case" width={870} height={490} className="rounded-br-[10px] [clip-path:polygon(96.21%_0%,100%_6.73%,100%_100%,0%_100%,0%_0%)]" priority />
             </div>
 
             <div className="flex gap-x-[10px] items-start justify-end">

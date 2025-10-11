@@ -1,0 +1,58 @@
+.button-mask {
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  min-width: 170px;
+  display: flex;
+  height: 46px;
+  width: auto;
+}
+
+.button-mask.black {
+  border-bottom-width: 2px;
+  border-top-width: 2px;
+}
+
+.button-mask::after,
+.button-mask::before {
+  content: "";
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  position: absolute;
+  height: 46px;
+  width: 16px;
+}
+
+.button-mask::after {
+  right: -16px;
+}
+
+.button-mask.green::after {
+  -webkit-mask-image: url("/icons/green-mask-right.png");
+  mask-image: url("/icons/green-mask-right.png");
+  background-color: #99ff00;
+}
+
+.button-mask.black::after {
+  -webkit-mask-image: url("/icons/black-mask-right.png");
+  mask-image: url("/icons/black-mask-right.png");
+  background-color: #e4fafb;
+  top: -2px;
+}
+
+.button-mask::before {
+  left: -16px;
+}
+
+.button-mask.green::before {
+  -webkit-mask-image: url("/icons/green-mask-left.png");
+  mask-image: url("/icons/green-mask-left.png");
+  background-color: #99ff00;
+}
+
+.button-mask.black::before {
+  -webkit-mask-image: url("/icons/black-mask-left.png");
+  mask-image: url("/icons/black-mask-left.png");
+  background-color: #e4fafb;
+  top: -2px;
+}
